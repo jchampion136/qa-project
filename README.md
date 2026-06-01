@@ -1,3 +1,6 @@
 # QA Project
 A quality assurance automation project.
-# qa-project
+
+## Team
+- Lead: Your Name
+- Role: QA Engineer
